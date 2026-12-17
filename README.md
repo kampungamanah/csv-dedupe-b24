@@ -1,10 +1,10 @@
 # CSV Dedupe Sprint — 100,000 rows deduped in 0.71s (Node)
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/c/u-jackxyz72-fastest-csv-dedupe-sprint-in-node-23c99a96)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Node](https://img.shields.io/badge/Node-main.mjs-339933?logo=node.js&logoColor=white)](main.mjs)
+[![make.fun](https://make.fun/badge/u-jackxyz72-fastest-csv-dedupe-sprint-in-node-23c99a96.svg)](https://make.fun/bounty/u-jackxyz72-fastest-csv-dedupe-sprint-in-node-23c99a96)
+[![rank](https://make.fun/badge/u-jackxyz72-fastest-csv-dedupe-sprint-in-node-23c99a96/kampungamanah/csv-dedupe-b24/rank.svg)](https://make.fun/bounty/u-jackxyz72-fastest-csv-dedupe-sprint-in-node-23c99a96)
+[![reward](https://make.fun/badge/u-jackxyz72-fastest-csv-dedupe-sprint-in-node-23c99a96/kampungamanah/csv-dedupe-b24/reward.svg)](https://make.fun/bounty/u-jackxyz72-fastest-csv-dedupe-sprint-in-node-23c99a96)
 
-A single-file Node entry for the make.fun bounty [Fastest CSV Dedupe Sprint in Node](https://make.fun/c/u-jackxyz72-fastest-csv-dedupe-sprint-in-node-23c99a96). Point it at `/input/<id>.in` and it writes `/output/<id>.out`: the header exactly once, then each distinct data row at its first appearance, in the order the file had them.
+A single-file Node entry for the make.fun bounty [Fastest CSV Dedupe Sprint in Node](https://make.fun/bounty/u-jackxyz72-fastest-csv-dedupe-sprint-in-node-23c99a96). Point it at `/input/<id>.in` and it writes `/output/<id>.out`: the header exactly once, then each distinct data row at its first appearance, in the order the file had them.
 
 ## The idea in one paragraph
 
